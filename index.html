@@ -210,7 +210,7 @@
             <h2>Founding Client Program</h2>
             <p class="founding-price">
               <span class="free">Free</span>
-              <span class="was">normally <s>$2,000</s></span>
+              <span class="was">normally <s>$2,200</s></span>
             </p>
             <p>
               We're new, and we want to prove ourselves with real results. Our first two clients get a
@@ -245,7 +245,7 @@
                 <li>Feedback within 5 days of each draft</li>
                 <li>A referral, if you're happy (optional)</li>
               </ul>
-              <p class="fine">Optional ongoing care is available after launch at a founding rate of $50–75/month.</p>
+              <p class="fine">Optional Standard Care after launch at a founding rate of $69/month (normally $99).</p>
             </div>
           </div>
         </div>
@@ -253,90 +253,384 @@
     </section>
 
     <!-- ============ PRICING ============ -->
+    <!-- All prices in CAD, before tax. -->
     <section class="section" id="pricing">
       <div class="container">
         <header class="section-head reveal">
           <p class="kicker">Pricing</p>
           <h2>Simple, upfront pricing</h2>
-          <p>No hourly surprises. You'll get a clear quote before any work begins.</p>
+          <p>No hourly surprises. You get a fixed quote before any work begins. All prices in CAD, plus applicable tax.</p>
         </header>
 
-        <div class="pricing-group reveal">
+        <div class="price-tabs reveal" role="tablist" aria-label="Pricing categories">
+          <button type="button" role="tab" id="tab-web" aria-controls="panel-web" aria-selected="true">Websites</button>
+          <button type="button" role="tab" id="tab-care" aria-controls="panel-care" aria-selected="false">Fixes &amp; care</button>
+          <button type="button" role="tab" id="tab-admin" aria-controls="panel-admin" aria-selected="false">Email &amp; domains</button>
+          <button type="button" role="tab" id="tab-it" aria-controls="panel-it" aria-selected="false">IT help</button>
+          <button type="button" role="tab" id="tab-auto" aria-controls="panel-auto" aria-selected="false">Automations &amp; apps</button>
+        </div>
+
+        <!-- ---------- Websites ---------- -->
+        <div class="price-panel" id="panel-web" role="tabpanel" aria-labelledby="tab-web">
           <h3 class="group-title">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18"/></svg>
-            Websites
+            New websites &amp; redesigns
           </h3>
-          <div class="cards-2">
+          <div class="cards-3">
             <article class="card price-card">
-              <p class="plan">Site Job</p>
-              <p class="price">$600&ndash;750 <span>flat</span></p>
-              <p class="plan-desc">A focused project of about 5&ndash;7 hours of work.</p>
+              <p class="plan">Site Refresh</p>
+              <p class="price">$1,200 <span>flat</span></p>
+              <p class="plan-desc">Your current site works but looks dated. We modernise it without starting over.</p>
               <ul class="check-list">
-                <li>Fixes &amp; bug cleanups</li>
-                <li>Site tidy-ups &amp; speed improvements</li>
-                <li>Template-based site build</li>
-                <li>Fixed price agreed upfront</li>
+                <li>New look for up to 5 existing pages</li>
+                <li>Fixed for phones &amp; tablets</li>
+                <li>Speed &amp; HTTPS check-up</li>
+                <li>Click-to-call, map &amp; hours</li>
+                <li>1 round of revisions</li>
+                <li>Ready in about 1&ndash;2 weeks</li>
               </ul>
-              <a href="#contact" class="btn btn-outline" data-interest="Site Job">Request a site job</a>
+              <a href="#contact" class="btn btn-outline" data-interest="Site Refresh">Refresh my site</a>
+            </article>
+
+            <article class="card price-card highlight-card">
+              <p class="tag">Most popular</p>
+              <p class="plan">Starter Site</p>
+              <p class="price">$2,200 <span>flat</span></p>
+              <p class="plan-desc">A complete new site or full redesign for a small business.</p>
+              <ul class="check-list">
+                <li>Up to 5 mobile-friendly pages</li>
+                <li>Contact or booking form</li>
+                <li>Basic search (SEO) setup</li>
+                <li>Old links redirected, so you keep your Google ranking</li>
+                <li>We move your existing content over</li>
+                <li>2 rounds of revisions + 30 days of fixes</li>
+                <li>Ready in about 2&ndash;4 weeks</li>
+              </ul>
+              <a href="#contact" class="btn btn-primary" data-interest="Starter Site">Start my site</a>
             </article>
 
             <article class="card price-card">
-              <p class="plan">Website Care Plan</p>
-              <p class="price">$200 <span>/ month</span></p>
-              <p class="plan-desc">Peace of mind. We keep your site healthy, secure and up to date.</p>
+              <p class="plan">Growth Site</p>
+              <p class="price"><small>from</small> $3,800</p>
+              <p class="plan-desc">For businesses that sell, book or take payments online.</p>
+              <ul class="check-list">
+                <li>Up to 10 pages, custom design</li>
+                <li>Online booking or payments</li>
+                <li>Small shop (up to 25 products)</li>
+                <li>Help writing your page copy</li>
+                <li>Google Analytics &amp; Business Profile</li>
+                <li>3 rounds of revisions + 60 days of fixes</li>
+                <li>Ready in about 4&ndash;6 weeks</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline" data-interest="Growth Site">Plan a bigger site</a>
+            </article>
+          </div>
+          <p class="price-note">Extra pages $150 each. Hosting and domain are in your name and usually cost $5&ndash;25/month, paid directly to the provider.</p>
+        </div>
+
+        <!-- ---------- Fixes & care ---------- -->
+        <div class="price-panel" id="panel-care" role="tabpanel" aria-labelledby="tab-care">
+          <h3 class="group-title">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg>
+            Fixes &amp; bug cleanups
+          </h3>
+          <div class="cards-2">
+            <article class="card price-card">
+              <p class="plan">Quick Fix</p>
+              <p class="price">$150 <span>flat</span></p>
+              <p class="plan-desc">One thing is broken and you need it working again.</p>
+              <ul class="check-list">
+                <li>One issue, up to 1.5 hours</li>
+                <li>Broken form, page, layout or link</li>
+                <li>Usually done within 2 business days</li>
+                <li>No fix, no charge</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline" data-interest="Quick Fix">Fix something</a>
+            </article>
+
+            <article class="card price-card">
+              <p class="plan">Fix Bundle</p>
+              <p class="price">$600 <span>flat</span></p>
+              <p class="plan-desc">A list of problems, tidy-ups or changes, sorted in one go.</p>
+              <ul class="check-list">
+                <li>Up to 6 hours of work</li>
+                <li>Bug fixes, speed &amp; security cleanup</li>
+                <li>Content and layout changes</li>
+                <li>Short report of what we changed</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline" data-interest="Fix Bundle">Send me the list</a>
+            </article>
+          </div>
+
+          <h3 class="group-title group-gap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>
+            Website care plans
+          </h3>
+          <div class="cards-3">
+            <article class="card price-card">
+              <p class="plan">Essential Care</p>
+              <p class="price">$49 <span>/ month</span></p>
+              <p class="plan-desc">Keeps your site safe and online.</p>
               <ul class="check-list">
                 <li>Software &amp; plugin updates</li>
-                <li>Regular backups</li>
-                <li>Small fixes &amp; content edits</li>
-                <li>Priority support</li>
+                <li>Weekly backups</li>
+                <li>Uptime &amp; HTTPS monitoring</li>
+                <li>Fixes billed at 10% off</li>
               </ul>
-              <a href="#contact" class="btn btn-outline" data-interest="Website Care Plan">Start a care plan</a>
+              <a href="#contact" class="btn btn-outline" data-interest="Essential Care">Choose Essential</a>
             </article>
-          </div>
-        </div>
 
-        <div class="pricing-group reveal">
-          <h3 class="group-title">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
-            Automations
-          </h3>
-          <div class="cards-2">
             <article class="card price-card highlight-card">
-              <p class="tag">Biggest time-saver</p>
-              <p class="plan">Automation Build</p>
-              <p class="price"><small>from</small> $2,250</p>
-              <p class="plan-desc">A custom system that removes hours of manual work every week.</p>
+              <p class="tag">Best value</p>
+              <p class="plan">Standard Care</p>
+              <p class="price">$99 <span>/ month</span></p>
+              <p class="plan-desc">Everything in Essential, plus help when you need changes.</p>
               <ul class="check-list">
-                <li>Quote tools &amp; estimators</li>
-                <li>Booking &amp; invoice links</li>
-                <li>Inventory tracking</li>
-                <li>Custom internal tools</li>
+                <li>1 hour of edits or fixes each month</li>
+                <li>Daily backups</li>
+                <li>Monthly health report</li>
+                <li>Reply within 1 business day</li>
               </ul>
-              <a href="#contact" class="btn btn-primary" data-interest="Automation Build">Discuss an automation</a>
+              <a href="#contact" class="btn btn-primary" data-interest="Standard Care">Choose Standard</a>
             </article>
 
             <article class="card price-card">
-              <p class="plan">Automation Support</p>
-              <p class="price">$150 <span>/ month</span></p>
-              <p class="plan-desc">Keep your automations running smoothly as your business changes.</p>
+              <p class="plan">Priority Care</p>
+              <p class="price">$199 <span>/ month</span></p>
+              <p class="plan-desc">For sites that bring in bookings or sales every day.</p>
               <ul class="check-list">
-                <li>Fixes when something breaks</li>
-                <li>Tweaks &amp; small improvements</li>
-                <li>Ongoing monitoring</li>
-                <li>Direct support line</li>
+                <li>3 hours of edits or fixes each month</li>
+                <li>Same-day reply on urgent issues</li>
+                <li>Quarterly speed &amp; SEO check</li>
+                <li>Business email support included</li>
               </ul>
-              <a href="#contact" class="btn btn-outline" data-interest="Automation Support">Add support</a>
+              <a href="#contact" class="btn btn-outline" data-interest="Priority Care">Choose Priority</a>
+            </article>
+          </div>
+          <p class="price-note">Unused hours don't roll over. Cancel any time with 30 days' notice.</p>
+        </div>
+
+        <!-- ---------- Email & domains ---------- -->
+        <div class="price-panel" id="panel-admin" role="tabpanel" aria-labelledby="tab-admin">
+          <h3 class="group-title">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
+            Domain, email &amp; tech admin
+          </h3>
+          <div class="cards-3">
+            <article class="card price-card highlight-card">
+              <p class="tag">Most requested</p>
+              <p class="plan">Business Email Setup</p>
+              <p class="price">$250 <span>flat</span></p>
+              <p class="plan-desc">A professional you@yourbusiness.ca address that lands in the inbox, not spam.</p>
+              <ul class="check-list">
+                <li>Google Workspace or Microsoft 365</li>
+                <li>Up to 5 mailboxes</li>
+                <li>Anti-spam records (SPF, DKIM, DMARC)</li>
+                <li>Set up on your phone &amp; computer</li>
+                <li>Extra mailboxes $25 each</li>
+              </ul>
+              <a href="#contact" class="btn btn-primary" data-interest="Business Email Setup">Set up my email</a>
+            </article>
+
+            <article class="card price-card">
+              <p class="plan">Domain &amp; HTTPS Setup</p>
+              <p class="price">$150 <span>flat</span></p>
+              <p class="plan-desc">Get your web address registered, pointed and secured properly.</p>
+              <ul class="check-list">
+                <li>Register or transfer your domain</li>
+                <li>DNS records set up correctly</li>
+                <li>HTTPS certificate that auto-renews</li>
+                <li>Everything registered in your name</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline" data-interest="Domain &amp; HTTPS Setup">Sort my domain</a>
+            </article>
+
+            <article class="card price-card">
+              <p class="plan">Launch Bundle</p>
+              <p class="price">$495 <span>flat</span></p>
+              <p class="plan-desc">The full &ldquo;get set up properly&rdquo; package. Save $55.</p>
+              <ul class="check-list">
+                <li>Business Email Setup</li>
+                <li>Domain &amp; HTTPS Setup</li>
+                <li>Google Business Profile set up &amp; verified</li>
+                <li>30-minute walkthrough</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline" data-interest="Launch Bundle">Get the bundle</a>
+            </article>
+          </div>
+          <p class="price-note">
+            Moving email from an old provider: $50 per mailbox. Google Business Profile on its own: $150.
+            Email and domain subscriptions are billed to you directly by the provider (Google Workspace is about $9&ndash;11 per person/month).
+          </p>
+        </div>
+
+        <!-- ---------- IT help ---------- -->
+        <div class="price-panel" id="panel-it" role="tabpanel" aria-labelledby="tab-it">
+          <h3 class="group-title">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+            General IT help
+          </h3>
+          <div class="cards-3">
+            <article class="card price-card">
+              <p class="plan">Pay as you go</p>
+              <p class="price">$100 <span>/ hour</span></p>
+              <p class="plan-desc">For one-off problems: no commitment.</p>
+              <ul class="check-list">
+                <li>Remote help, 30-minute minimum</li>
+                <li>Billed in 15-minute steps after that</li>
+                <li>Printers, Wi-Fi, accounts, new laptops</li>
+                <li>On-site visits: 1-hour minimum</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline" data-interest="IT help (hourly)">Get help now</a>
+            </article>
+
+            <article class="card price-card highlight-card">
+              <p class="tag">Save 10%</p>
+              <p class="plan">IT Help Block</p>
+              <p class="price">$450 <span>/ 5 hours</span></p>
+              <p class="plan-desc">Prepaid hours you use whenever something comes up.</p>
+              <ul class="check-list">
+                <li>5 hours at $90/hour</li>
+                <li>Use them over 6 months</li>
+                <li>Priority over hourly requests</li>
+                <li>10-hour block: $850</li>
+              </ul>
+              <a href="#contact" class="btn btn-primary" data-interest="IT Help Block">Buy a block</a>
+            </article>
+
+            <article class="card price-card">
+              <p class="plan">IT Help Plan</p>
+              <p class="price">$149 <span>/ month</span></p>
+              <p class="plan-desc">Your on-call tech person, for teams of up to 5.</p>
+              <ul class="check-list">
+                <li>2 hours of help each month</li>
+                <li>New staff set up, leavers locked out</li>
+                <li>Email, passwords &amp; account admin</li>
+                <li>Backup &amp; security check each quarter</li>
+                <li>Extra people: $20 each/month</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline" data-interest="IT Help Plan">Start a plan</a>
             </article>
           </div>
         </div>
 
-        <div class="admin-banner reveal">
-          <div>
-            <h3>Need a quick tech admin task?</h3>
-            <p>Business email on your domain, HTTPS certificates, DNS records, domain transfers. Quoted per job, usually same-week.</p>
+        <!-- ---------- Automations & apps ---------- -->
+        <div class="price-panel" id="panel-auto" role="tabpanel" aria-labelledby="tab-auto">
+          <h3 class="group-title">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
+            Automations &amp; custom apps
+          </h3>
+          <div class="cards-3">
+            <article class="card price-card">
+              <p class="plan">Quick Automation</p>
+              <p class="price">$450 <span>flat</span></p>
+              <p class="plan-desc">One simple job that runs itself, connecting 2 of your apps.</p>
+              <ul class="check-list">
+                <li>e.g. web form &rarr; spreadsheet + text alert</li>
+                <li>e.g. new booking &rarr; confirmation email</li>
+                <li>Tested, documented, handed over</li>
+                <li>Ready in about a week</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline" data-interest="Quick Automation">Automate one task</a>
+            </article>
+
+            <article class="card price-card highlight-card">
+              <p class="tag">Biggest time-saver</p>
+              <p class="plan">Workflow Automation</p>
+              <p class="price">$1,200&ndash;2,500</p>
+              <p class="plan-desc">A multi-step process across 3&ndash;5 apps, from first enquiry to paid invoice.</p>
+              <ul class="check-list">
+                <li>Quotes &amp; estimates sent instantly</li>
+                <li>Booking, invoice &amp; payment links</li>
+                <li>Inventory or job tracking</li>
+                <li>Ready in about 2&ndash;4 weeks</li>
+              </ul>
+              <a href="#contact" class="btn btn-primary" data-interest="Workflow Automation">Discuss a workflow</a>
+            </article>
+
+            <article class="card price-card">
+              <p class="plan">Custom App or Tool</p>
+              <p class="price"><small>from</small> $4,000</p>
+              <p class="plan-desc">Something built just for your business, when off-the-shelf software doesn't fit.</p>
+              <ul class="check-list">
+                <li>Quote calculators &amp; booking tools</li>
+                <li>Staff dashboards &amp; job trackers</li>
+                <li>Customer portals</li>
+                <li>Ready in about 4&ndash;10 weeks</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline" data-interest="Custom App or Tool">Talk about an app</a>
+            </article>
           </div>
-          <a href="#contact" class="btn btn-primary" data-interest="Tech admin task">Get a quote</a>
+
+          <!-- Ballpark estimator: logic lives in script.js (ESTIMATOR section) -->
+          <div class="estimator" id="estimator">
+            <div class="est-head">
+              <h3>Get a ballpark price in 30 seconds</h3>
+              <p>Pick what fits. This gives you a rough range; your fixed quote comes after a free call.</p>
+            </div>
+
+            <form class="est-form" id="est-form" onsubmit="return false">
+              <fieldset>
+                <legend>What do you need?</legend>
+                <div class="est-options">
+                  <label class="chip"><input type="radio" name="est-type" value="auto" checked><span>Automate a process</span></label>
+                  <label class="chip"><input type="radio" name="est-type" value="app"><span>A custom app or tool</span></label>
+                </div>
+              </fieldset>
+
+              <fieldset>
+                <legend>How big is it?</legend>
+                <div class="est-options" data-for="auto">
+                  <label class="chip"><input type="radio" name="est-size-auto" value="450" data-label="Simple: one task, 2 apps" checked><span>Simple<small>One task, 2 apps</small></span></label>
+                  <label class="chip"><input type="radio" name="est-size-auto" value="1200" data-label="Standard: several steps, 3 to 4 apps"><span>Standard<small>Several steps, 3&ndash;4 apps</small></span></label>
+                  <label class="chip"><input type="radio" name="est-size-auto" value="2400" data-label="Advanced: 5+ apps or several processes"><span>Advanced<small>5+ apps or several processes</small></span></label>
+                </div>
+                <div class="est-options" data-for="app" hidden>
+                  <label class="chip"><input type="radio" name="est-size-app" value="4000" data-label="Small: 1 to 3 screens" checked><span>Small<small>1&ndash;3 screens</small></span></label>
+                  <label class="chip"><input type="radio" name="est-size-app" value="7500" data-label="Medium: 4 to 8 screens"><span>Medium<small>4&ndash;8 screens</small></span></label>
+                  <label class="chip"><input type="radio" name="est-size-app" value="12000" data-label="Large: 9+ screens"><span>Large<small>9+ screens</small></span></label>
+                </div>
+              </fieldset>
+
+              <fieldset>
+                <legend>Does it need to&hellip;</legend>
+                <div class="est-options" data-for="auto">
+                  <label class="chip"><input type="checkbox" value="350" data-label="Create documents"><span>Create PDFs (quotes, invoices)</span></label>
+                  <label class="chip"><input type="checkbox" value="350" data-label="Take payments"><span>Take payments</span></label>
+                  <label class="chip"><input type="checkbox" value="500" data-label="Use AI"><span>Use AI (sort, summarise, reply)</span></label>
+                  <label class="chip"><input type="checkbox" value="300" data-label="Import existing data"><span>Clean up or import old data</span></label>
+                  <label class="chip"><input type="checkbox" value="600" data-label="Reports dashboard"><span>Show a reports dashboard</span></label>
+                </div>
+                <div class="est-options" data-for="app" hidden>
+                  <label class="chip"><input type="checkbox" value="1500" data-label="Customer logins"><span>Let customers log in</span></label>
+                  <label class="chip"><input type="checkbox" value="800" data-label="Take payments"><span>Take payments</span></label>
+                  <label class="chip"><input type="checkbox" value="400" data-label="File uploads"><span>Handle file &amp; photo uploads</span></label>
+                  <label class="chip"><input type="checkbox" value="900" data-label="Connect to other apps"><span>Connect to your other apps</span></label>
+                  <label class="chip"><input type="checkbox" value="900" data-label="Reports dashboard"><span>Show reports &amp; charts</span></label>
+                  <label class="chip"><input type="checkbox" value="500" data-label="Import existing data"><span>Import old spreadsheets/data</span></label>
+                  <label class="chip"><input type="checkbox" value="1200" data-label="Use AI"><span>Use AI features</span></label>
+                </div>
+              </fieldset>
+            </form>
+
+            <div class="est-result" aria-live="polite">
+              <p class="est-label">Estimated project price</p>
+              <p class="est-range" id="est-range">$400&ndash;600</p>
+              <ul class="est-meta">
+                <li><b id="est-time">About 1 week</b><small>Typical timeline</small></li>
+                <li><b id="est-support">$75/month</b><small>Optional support after launch</small></li>
+              </ul>
+              <a href="#contact" class="btn btn-lime btn-block" id="est-cta">Get my fixed quote</a>
+              <p class="est-fine">Ballpark only, in CAD, before tax. Software subscriptions (e.g. Zapier, hosting) are billed to you directly.</p>
+            </div>
+          </div>
+
+          <p class="price-note">
+            Larger or unclear projects start with a <b>Scoping Session ($300)</b>: we map the process, list exactly what gets built and give you a fixed quote.
+            The $300 comes off the project if you go ahead. Ongoing support: automations from $75/month, custom apps (incl. hosting) from $99/month.
+          </p>
         </div>
+
       </div>
     </section>
 
@@ -475,7 +769,7 @@
           </details>
           <details>
             <summary>How long does a website take?</summary>
-            <p>A small site of up to 5 pages usually takes 2&ndash;4 weeks, depending mostly on how quickly content and feedback come together. Site jobs and admin tasks are often done within a week.</p>
+            <p>A small site of up to 5 pages usually takes 2&ndash;4 weeks, depending mostly on how quickly content and feedback come together. Fixes, email setup and admin tasks are usually done within a week.</p>
           </details>
           <details>
             <summary>Who owns the website and domain?</summary>
@@ -496,6 +790,18 @@
           <details>
             <summary>Do I have to sign up for a monthly plan?</summary>
             <p>No. Care and support plans are optional. Many clients choose one for peace of mind, but you're free to just book one-off work whenever you need it.</p>
+          </details>
+          <details>
+            <summary>Why do automations and apps show a price range?</summary>
+            <p>Every business works a little differently, so the same &ldquo;quote tool&rdquo; can be a day's work or a few weeks'. The estimator gives you an honest ballpark. After a free call (or a Scoping Session for bigger projects) you get a fixed price that won't change unless you change what's being built.</p>
+          </details>
+          <details>
+            <summary>How do payments work?</summary>
+            <p>Jobs under $1,000 are paid when the work is done. Larger projects are 50% up front and 50% at launch; projects over $5,000 can be split into three payments tied to milestones. Monthly plans are billed at the start of each month.</p>
+          </details>
+          <details>
+            <summary>Are software and subscription costs included?</summary>
+            <p>No. Things like hosting, your domain, Google Workspace or Zapier are set up in your name and billed to you directly by the provider, at their price with no markup. We'll tell you exactly what they'll cost before you commit.</p>
           </details>
         </div>
       </div>
@@ -546,12 +852,34 @@
             <span>I'm interested in</span>
             <select name="interest" id="interest">
               <option>Founding Client Program</option>
-              <option>New website</option>
-              <option>Site Job</option>
-              <option>Website Care Plan</option>
-              <option>Automation Build</option>
-              <option>Automation Support</option>
-              <option>Tech admin task</option>
+              <optgroup label="Websites">
+                <option>Site Refresh</option>
+                <option>Starter Site</option>
+                <option>Growth Site</option>
+              </optgroup>
+              <optgroup label="Fixes &amp; care">
+                <option>Quick Fix</option>
+                <option>Fix Bundle</option>
+                <option>Essential Care</option>
+                <option>Standard Care</option>
+                <option>Priority Care</option>
+              </optgroup>
+              <optgroup label="Email &amp; domains">
+                <option>Business Email Setup</option>
+                <option>Domain &amp; HTTPS Setup</option>
+                <option>Launch Bundle</option>
+              </optgroup>
+              <optgroup label="IT help">
+                <option>IT help (hourly)</option>
+                <option>IT Help Block</option>
+                <option>IT Help Plan</option>
+              </optgroup>
+              <optgroup label="Automations &amp; apps">
+                <option>Quick Automation</option>
+                <option>Workflow Automation</option>
+                <option>Custom App or Tool</option>
+                <option>Scoping Session</option>
+              </optgroup>
               <option>Not sure yet</option>
             </select>
           </label>

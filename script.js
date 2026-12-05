@@ -47,6 +47,71 @@
     items.forEach(function (el) { el.classList.add('in'); });
   }
 
+  // Pricing tabs
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.price-tabs [role="tab"]'));
+  function selectTab(tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', String(on));
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () { selectTab(tab); });
+    tab.addEventListener('keydown', function (e) {
+      var next = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : null;
+      if (next === null) return;
+      e.preventDefault();
+      selectTab(tabs[(next + tabs.length) % tabs.length], true);
+    });
+  });
+  if (tabs.length) selectTab(tabs[0]);
+
+  // ESTIMATOR: ballpark price for automations & custom apps.
+  // Prices come from the value="" of each option in index.html. Range is total x 0.9 to x 1.3.
+  var estForm = document.getElementById('est-form');
+  var estSummary = '';
+  function money(n) {
+    var step = n < 2000 ? 50 : 100;
+    return '$' + (Math.round(n / step) * step).toLocaleString('en-CA');
+  }
+  function updateEstimate() {
+    var type = estForm.querySelector('input[name="est-type"]:checked').value;
+    estForm.querySelectorAll('[data-for]').forEach(function (group) {
+      group.hidden = group.getAttribute('data-for') !== type;
+    });
+    var size = estForm.querySelector('input[name="est-size-' + type + '"]:checked');
+    var total = Number(size.value);
+    var extras = [];
+    estForm.querySelectorAll('[data-for="' + type + '"] input[type="checkbox"]:checked').forEach(function (cb) {
+      total += Number(cb.value);
+      extras.push(cb.getAttribute('data-label'));
+    });
+    var low = total * 0.9, high = total * 1.3;
+    var time = total < 1000 ? 'About 1 week' : total < 3000 ? '2–4 weeks' : total < 8000 ? '4–6 weeks' : '6–10 weeks';
+    var support = type === 'auto' ? '$75/month' : 'From $99/month';
+    var range = money(low) + '–' + money(high).slice(1);
+    document.getElementById('est-range').textContent = range;
+    document.getElementById('est-time').textContent = time;
+    document.getElementById('est-support').textContent = support;
+    estSummary =
+      'Estimator: ' + (type === 'auto' ? 'Automation' : 'Custom app') + ', ' + size.getAttribute('data-label') +
+      (extras.length ? '. Needs: ' + extras.join(', ') : '') + '. Ballpark ' + range + '.';
+    document.getElementById('est-cta').setAttribute('data-interest', type === 'auto'
+      ? (total >= 1200 ? 'Workflow Automation' : 'Quick Automation')
+      : 'Custom App or Tool');
+  }
+  if (estForm) {
+    estForm.addEventListener('change', updateEstimate);
+    updateEstimate();
+    document.getElementById('est-cta').addEventListener('click', function () {
+      var msg = document.querySelector('#contact-form textarea[name="message"]');
+      if (msg) msg.value = estSummary + '\n\n' + msg.value.replace(/^Estimator:.*\n*/, '');
+    });
+  }
+
   // Buttons with data-interest pre-select the form dropdown
   var interest = document.getElementById('interest');
   document.querySelectorAll('[data-interest]').forEach(function (btn) {

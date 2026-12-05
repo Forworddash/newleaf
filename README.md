@@ -19,7 +19,7 @@ python3 -m http.server 8000
 | Contact form | Create a free form at https://formspree.io and replace `YOUR_FORM_ID` in `index.html`. Until then, the form opens the visitor's email app instead |
 | Email address | Search for `hello@leafworkssoftware.ca` in `index.html` and `script.js` |
 | Domain | `CNAME` and `og:url` in the `<head>` (currently leafworkssoftware.ca) |
-| Prices | `#founding` and `#pricing` sections |
+| Prices | `#founding` and `#pricing` sections. Estimator prices are the `value="..."` on its options. |
 
 ## Hosting (free options)
 
