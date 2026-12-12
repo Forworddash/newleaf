@@ -13,9 +13,8 @@ python3 -m http.server 8000
 
 | What | Where |
 |---|---|
-| About text (founder name, background, years) | `index.html`, `#about` section, the `[bracketed]` text |
-| Founder photo | `index.html`, swap `.photo-placeholder` for an `<img>` (see the comment) |
-| Testimonials | `index.html`, `#testimonials` section, the `[bracketed]` text and initials |
+| About text | `index.html`, `#about` section (no photo; the panel shows the leaf icon and "5+ years") |
+| Testimonials | `index.html`, `#testimonials` currently says "coming soon". Swap in real quotes when you have them (see the comment) |
 | Contact form | Create a free form at https://formspree.io and replace `YOUR_FORM_ID` in `index.html`. Until then, the form opens the visitor's email app instead |
 | Email address | Search for `hello@leafworkssoftware.ca` in `index.html` and `script.js` |
 | Domain | `CNAME` and `og:url` in the `<head>` (currently leafworkssoftware.ca) |

@@ -415,14 +415,19 @@ p  { margin: 0 0 1em; }
 /* ---------- About ---------- */
 .about-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 72px; align-items: center; }
 .about-photo { position: relative; }
-.photo-placeholder {
-  aspect-ratio: 4 / 5; border-radius: 24px; display: grid; place-items: center; align-content: center; gap: 12px;
+.about-visual {
+  aspect-ratio: 4 / 5; border-radius: 24px; display: grid; place-items: center; align-content: center; gap: 28px;
   background:
     linear-gradient(135deg, rgba(183,242,107,.35), transparent 60%),
     var(--green-100);
-  border: 1px solid var(--line); color: var(--green-700); font-weight: 600;
+  border: 1px solid var(--line);
 }
-.photo-placeholder svg { width: 90px; height: 90px; fill: none; stroke: currentColor; stroke-width: 1.2; opacity: .6; }
+.about-visual img { width: 140px; height: auto; }
+.about-visual ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.about-visual li {
+  background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px;
+  font-size: .88rem; font-weight: 600; color: var(--green-800);
+}
 .about-photo img { border-radius: 24px; aspect-ratio: 4 / 5; object-fit: cover; width: 100%; }
 .about-stat {
   position: absolute; right: -24px; bottom: 36px; background: var(--green-800); color: #fff;
@@ -437,6 +442,13 @@ p  { margin: 0 0 1em; }
 .values p { font-size: .93rem; color: var(--ink-3); margin: 0; }
 
 /* ---------- Testimonials ---------- */
+.coming-soon {
+  max-width: 640px; margin: 0 auto; text-align: center; background: #fff;
+  border: 1px dashed #b8d4c3; border-radius: var(--radius); padding: 40px 32px;
+}
+.coming-soon svg { width: 40px; height: 40px; fill: none; stroke: var(--lime-600); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; margin-bottom: 8px; }
+.coming-soon h3 { margin-bottom: 8px; }
+.coming-soon p { color: var(--ink-3); margin: 0 auto 22px; max-width: 480px; }
 .quote { margin: 0; display: flex; flex-direction: column; }
 .stars { color: #f5b301; letter-spacing: 3px; font-size: 1.05rem; margin-bottom: 14px; }
 .quote blockquote { margin: 0 0 26px; color: var(--ink); font-size: 1.04rem; flex: 1; }
